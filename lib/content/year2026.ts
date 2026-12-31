@@ -13,7 +13,7 @@ const year2026 = `## Self-studying 2026
     - feat: make WEEK rate limit reset day configurable https://github.com/envoyproxy/ratelimit/pull/1263
     - also started joining envoy/agentrouter's weekly monday meetings and am getting involved in agentrouter's cost-tracking working group 
 
-Check my 2027 for next year updates and initial goals :)
+Check my 2027.md for next year updates and initial goals :)
 
 ### December
 
