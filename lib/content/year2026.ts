@@ -1,8 +1,46 @@
 const year2026 = `## Self-studying 2026
 
-*updated 3rd Oct 2026*
+*updated 31st Dec 2026*
 
 ## Monthly updates
+
+### Review of initial goals
+
+- become a Kubestronaut - ✅ - got it in March I believe. Quicker than expected. Glad I did it, it was on my unofficial todo list for years. Ultimately, I still believe anyone that does the course and puts the time to learn the expected material (on KodeKloud) can pass any of these exams and wouldn't classify them as hard
+- obtain my Stanford AI Professional Certificate ❌ - ended up being a big financial investment that I didn't want to commit to (not sure what I was thinking 😄 but also the prices increased too much)
+- make a cool project - ✅ - after getting a job as a Backend Eng mid-year I could say some cool stuff I did internally. One thing I developed externally and then started using internally (even though in a more advanced state) was an AWS AgentCore to ADK Event translator for short-term events. Here is an issue I opened on adk's github - https://github.com/google/adk-python/issues/6920 It was something new so AI couldn't really help so it was an exciting little project. In addition I also contributed (a tiny bit) to envoyproxy
+    - ratelimit: add WEEK to envoy.type.v3.RateLimitUnit so dynamic weekly overrides can be applied https://github.com/envoyproxy/envoy/issues/49238
+    - feat: make WEEK rate limit reset day configurable https://github.com/envoyproxy/ratelimit/pull/1263
+    - also started joining envoy/agentrouter's weekly monday meetings and am getting involved in agentrouter's cost-tracking working group 
+
+Check my 2027 for next year updates and initial goals :)
+
+### December
+
+- got an annual subscription to TryHackMe and started to path for SOC Analyst 1
+- also did TryHackMe's Advent of Cyber 2026 - it was nice. Though it was similar to last year and given I have done other THM courses, it was simple but it was nice to be part of the event
+- read through the book Distributed Systems in Production: resilience, delivery, and observability. It's a 4 chapter book with each chapter coming from a book on distributed systems. I took note of some of the books to read in the new year.
+
+### October & November
+
+- I dedicated all my free time to preparing and teaching for Stanford's Probability for AI course - https://pai.stanford.edu/
+
+It was my first time teaching probability, statistics, MLE (hill-climbing, scoring, updating params) to a bigger group. Each week around 10-11 students attended covering the previous topics but also deep learning and fairness. The latter topics I feel were rushed but it's fine for a 6 week course and it can be used as a guide on what is to study (what topics to search for). I am glad there were students participating and answering/asking questions. Even though more advanced topics were covered, I wanted to make sure their fundamentals are in tact and that a model "learning" is essentially feeding it data, initializing it with some random parameter values for each feature, making predictions, measuring how wrong those predictions are using a loss function, and iteratively adjusting its parameters to minimize that loss
+
+As we went I also shared open and free resources for people that wanted to learn further and ultimately - CS109 which PAI is based on. 
+
+I also got 2 recognitions from 2 students :)
+
+- I wanted to say thank you for leading our section in Probability for AI. Your help made a real difference in how I'm learning.
+- Huge thank you for all the extra time and effort you put into each weekly section, for patiently answering every single question I had (even the rhetorical ones!), and for sharing all the additional learning materials. What I appreciated most was how invested you were in helping us understand and learn more.
+I only wish we could have you as a reference on our resumes! :) 
+Thank you for everything!
+
+I hope my live sessions, as an addition to Chris Piech's pre-recorded videos helped some students and understand what ChatGPT is under the hood and continue learning :)
+
+In terms of feedback, I always paused for questions and encouraged students to explain their train of thought on how they got to an answer. Even if two students say the same thing, often they reach it using different paths, and I wanted people to speak out those paths ad those paths can show understing or lack of fundamentals. Because of this I aften didn't go through all the materials on the slides but I made a decision to make sure fundamentals are understood and students speak their minds.
+
+I would do PAI in 2027 again :)
 
 ### September
 
