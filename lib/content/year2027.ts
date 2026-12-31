@@ -14,7 +14,7 @@ const year2027 = `## Self-studying 2027
 - read Designing Data-Intensive Applications
 - read Google's SRE book
 - read High Performance Browser Networking
-
+- (not really a studying goal, but) improve my deteriorated eating habits
 
 `;
 
